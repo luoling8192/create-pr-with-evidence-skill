@@ -5,7 +5,9 @@ A reusable agent skill that prepares and creates a pull request with evidence th
 ## What it does
 
 - Records the exact `base...head` range and separates stacked changes from the PR's own changes.
-- Writes a PR body that matches the scope: summary, change map, diagrams, risks, and verification.
+- Captures the user's request context (`## Context`) without exposing private data.
+- Records agent attribution (`## Agent` in PRs and issues, and `Assisted-by` trailers in commits).
+- Writes a PR body that matches the scope: summary, context, change map, diagrams, risks, verification, and agent attribution.
 - Adds `Before` and `After` diagrams for a fix that changes a flow or a state model.
 - Maps each high-risk invariant to a test, a check, or a named gap.
 - Captures before/after screenshots for UI changes and uploads them as GitHub user assets.
@@ -15,7 +17,7 @@ Repository instructions and PR templates take priority over the skill.
 
 ## When to use it
 
-Use it when you ask an agent to open, create, publish, or prepare a PR from the current branch.
+Use it when you ask an agent to open, create, publish, or prepare a PR from the current branch, file an issue, or write commit messages for a PR.
 
 Do not use it to review another person's PR.
 
